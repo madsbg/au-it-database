@@ -70,3 +70,7 @@ SELECT 1;
 ````
 Hvis forbindelsen til databaser serveren fungerer korrekt returneres resultatet '1'.
 
+
+## Forbehold
+
+Indholdet af dette repository er ikke faktatjekket, og der gives ingen garanti for korrektheden. Få altid information bekræftet fra flere forskellige uafhængige kilder.
