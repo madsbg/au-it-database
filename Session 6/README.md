@@ -11,7 +11,7 @@
 - Combining queries (`UNION` style)
 - Handling duplicates and sorting combined results
 
-**data for today**: script.sql
+**data for today**: script.sql [session6_complex_queries_dataset(1).sql]
 
 Extra material:
 
