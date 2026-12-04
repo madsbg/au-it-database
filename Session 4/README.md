@@ -2,6 +2,8 @@
 
 **Presentation**: week4.pdf [er_modeling_ek.pdf]
 
+the case study for the day: case.md [course_registration_assignment.md]
+
 **Book sections**:
 
 - ***Getting started*** (create/delete database, run scripts)
