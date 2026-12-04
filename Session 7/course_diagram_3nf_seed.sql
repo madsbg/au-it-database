@@ -1,4 +1,5 @@
 -- Tilføjet af Mads G. 2026-12-03
+-- Opret database til test data
 SET NAMES utf8mb4;
 DROP DATABASE IF EXISTS session7;
 CREATE DATABASE session7 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
