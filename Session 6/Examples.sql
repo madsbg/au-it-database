@@ -25,6 +25,14 @@ WHERE customer_id IN (
   FROM orders
 );
 
+-- Same query using JOIN
+SELECT full_name, city, email
+FROM customers AS c
+JOIN orders AS o
+ON c.customer_id = o.customer_id
+GROUP BY c.customer_id;
+
+
 -- Slide 6
 -- Derived tables in FROM
 SELECT customer_id, total_spent
@@ -48,7 +56,7 @@ SELECT product_name, price, (
 FROM products;
 
 -- Slide 8
--- Combining results with UNION
+-- Combining results with UNION (698 records)
 SELECT full_name, city
 FROM customers
 UNION
@@ -56,7 +64,7 @@ SELECT full_name, city
 FROM archived_customers;
 
 -- Slide 10
--- Sorting combined results
+-- Sorting combined results (770 records)
 SELECT full_name, city
 FROM customers
 UNION ALL
