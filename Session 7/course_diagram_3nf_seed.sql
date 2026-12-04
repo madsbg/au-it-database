@@ -1,7 +1,14 @@
+-- Tilføjet af Mads G. 2026-12-03
+SET NAMES utf8mb4;
+DROP DATABASE IF EXISTS session7;
+CREATE DATABASE session7 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE session7;
+
+
 -- 3NF schema kept close to the supplied table diagram
 -- Minimal additions: postal_codes and enrollments
 -- MariaDB / MySQL compatible
---SET NAMES utf8mb4;
+-- SET NAMES utf8mb4;
 
 DROP TABLE IF EXISTS enrollments;
 DROP TABLE IF EXISTS meetings;
