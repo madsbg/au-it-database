@@ -1,7 +1,7 @@
 # Eksamen
 
 ## Datoer
-- 13-12-2026 - Aflevering via WiseFlow
+- 14-12-2026 - Aflevering via [WISEflow](https://europe.wiseflow.net/login/license/65), senest kl. 12:00
 - 17-12-2026 - Mundtlig prøve kombineret med materiale uden forberedelsestid
 
 ## Opgave
